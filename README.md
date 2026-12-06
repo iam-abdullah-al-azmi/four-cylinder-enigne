@@ -38,8 +38,8 @@ Future work could add the missing engine parts, apply real materials and fits, r
 
 #### 1.3 Feature Tree Image
 
-| No  | Image |
-| :-: | :---: |
+| No  |                         Image                          |
+| :-: | :----------------------------------------------------: |
 | 01  | ![Piston Feature Tree](images/piston_feature_tree.png) |
 
 ### 2. Piston Ring
@@ -61,8 +61,8 @@ Future work could add the missing engine parts, apply real materials and fits, r
 
 #### 2.3 Feature Tree Image
 
-| No  | Image |
-| :-: | :---: |
+| No  |                              Image                               |
+| :-: | :--------------------------------------------------------------: |
 | 01  | ![Piston Ring Feature Tree](images/piston_ring_feature_tree.png) |
 
 ### 3. Crankshaft
@@ -91,8 +91,8 @@ Future work could add the missing engine parts, apply real materials and fits, r
 
 #### 3.3 Feature Tree Image
 
-| No  | Image |
-| :-: | :---: |
+| No  |                             Image                              |
+| :-: | :------------------------------------------------------------: |
 | 01  | ![Crankshaft Feature Tree](images/crankshaft_feature_tree.png) |
 
 ### 4. Connecting Rod
@@ -120,8 +120,8 @@ Future work could add the missing engine parts, apply real materials and fits, r
 
 #### 4.3 Feature Tree Image
 
-| No  | Image |
-| :-: | :---: |
+| No  |                                 Image                                  |
+| :-: | :--------------------------------------------------------------------: |
 | 01  | ![Connecting Rod Feature Tree](images/connecting_rod_feature_tree.png) |
 
 ### 5. Connecting Rod Cap
@@ -148,8 +148,8 @@ Future work could add the missing engine parts, apply real materials and fits, r
 
 #### 5.3 Feature Tree Image
 
-| No  | Image |
-| :-: | :---: |
+| No  |                                     Image                                      |
+| :-: | :----------------------------------------------------------------------------: |
 | 01  | ![Connecting Rod Cap Feature Tree](images/connecting_rod_cap_feature_tree.png) |
 
 ### 6. Piston Pin
@@ -172,8 +172,8 @@ Future work could add the missing engine parts, apply real materials and fits, r
 
 #### 6.3 Feature Tree Image
 
-| No  | Image |
-| :-: | :---: |
+| No  |                             Image                              |
+| :-: | :------------------------------------------------------------: |
 | 01  | ![Piston Pin Feature Tree](images/piston_pin_feature_tree.png) |
 
 ### 7. Final Design (Assembly)
@@ -192,12 +192,12 @@ Future work could add the missing engine parts, apply real materials and fits, r
 
 #### 7.2 Feature Tree
 
-| No  |       Name        |
-| :-: | :---------------: |
-| 01  | Concentric Mates  |
+| No  |       Name       |
+| :-: | :--------------: |
+| 01  | Concentric Mates |
 | 02  | Coincident Mates |
-| 03  |    Width Mates    |
-| 04  |   Local Pattern   |
+| 03  |   Width Mates    |
+| 04  |  Local Pattern   |
 
 ## Software Used
 
@@ -235,7 +235,7 @@ I thank my course instructors and the Islamic University of Technology (IUT) for
 
 ## References
 
-1. J. B. Heywood, *Internal Combustion Engine Fundamentals*, 2nd ed. New York, NY, USA: McGraw-Hill Education, 2018.
+1. J. B. Heywood, _Internal Combustion Engine Fundamentals_, 2nd ed. New York, NY, USA: McGraw-Hill Education, 2018.
 2. Wikipedia, "Straight-four engine." [https://en.wikipedia.org/wiki/Straight-four_engine](https://en.wikipedia.org/wiki/Straight-four_engine)
 3. Wikipedia, "Firing order." [https://en.wikipedia.org/wiki/Firing_order](https://en.wikipedia.org/wiki/Firing_order)
 4. Wikipedia, "Crankshaft." [https://en.wikipedia.org/wiki/Crankshaft](https://en.wikipedia.org/wiki/Crankshaft)
@@ -245,4 +245,3 @@ I thank my course instructors and the Islamic University of Technology (IUT) for
 8. Perkins, "Piston rings have triple purpose." [https://www.perkins.com/en_GB/aftermarket/overhaul/overhaul-components/cylinder-components/piston-rings.html](https://www.perkins.com/en_GB/aftermarket/overhaul/overhaul-components/cylinder-components/piston-rings.html)
 9. FIRGELLI Automations, "Four Cylinder Motor Mechanism: How It Works, Diagram, Parts, Firing Order and Uses Explained." [https://www.firgelliauto.com/blogs/mechanisms/four-cylinder-motor](https://www.firgelliauto.com/blogs/mechanisms/four-cylinder-motor)
 10. Dassault Systèmes, "SolidWorks." [https://www.solidworks.com](https://www.solidworks.com)
-
